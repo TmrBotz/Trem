@@ -1,0 +1,108 @@
+{
+  "title": "Prehistory Quiz - 10 Questions",
+  "description": "Basic questions about prehistory (stone age, tools, early humans).",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Prehistory kya hoti hai?",
+      "options": [
+        "Praacheen itihas jisme likhit record nahi hota",
+        "Modern history",
+        "Sirf geological events",
+        "Medieval history"
+      ],
+      "answer": "Praacheen itihas jisme likhit record nahi hota",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Old Stone Age ko kya kaha jata hai?",
+      "options": ["Paleolithic", "Neolithic", "Bronze Age", "Iron Age"],
+      "answer": "Paleolithic",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "Neolithic Revolution kis cheez se judi hai?",
+      "options": [
+        "Krishi (agriculture) aur settled life",
+        "Pehla use of metal",
+        "Jet engines ka avishkar",
+        "Printing press ka avishkar"
+      ],
+      "answer": "Krishi (agriculture) aur settled life",
+      "difficulty": "medium"
+    },
+    {
+      "id": 4,
+      "question": "Homo sapiens ka approximate origination kab maana jata hai?",
+      "options": [
+        "Around 300,000 years ago",
+        "Around 2 million years ago",
+        "Around 10,000 years ago",
+        "Around 50,000 years ago"
+      ],
+      "answer": "Around 300,000 years ago",
+      "difficulty": "medium"
+    },
+    {
+      "id": 5,
+      "question": "Microliths kis period me zyada istemal hue?",
+      "options": ["Mesolithic", "Paleolithic", "Neolithic", "Bronze Age"],
+      "answer": "Mesolithic",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "question": "Cave paintings sabse prachin examples kahan milte hain?",
+      "options": [
+        "Lascaux (France) aur Altamira (Spain)",
+        "New York (USA)",
+        "Tokyo (Japan)",
+        "Sydney (Australia)"
+      ],
+      "answer": "Lascaux (France) aur Altamira (Spain)",
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "Domestication of animals ka prarambh kis period me hua?",
+      "options": ["Neolithic", "Paleolithic", "Iron Age", "Bronze Age"],
+      "answer": "Neolithic",
+      "difficulty": "medium"
+    },
+    {
+      "id": 8,
+      "question": "Tool making me flaking technique sabse zyada kiske saath judi hai?",
+      "options": ["Stone tools (flaked stone)", "Metal casting", "3D printing", "Ceramics"],
+      "answer": "Stone tools (flaked stone)",
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "Agriculture ka sthaan (origin) sabse pehle kahan maana jata hai?",
+      "options": [
+        "Fertile Crescent (Middle East)",
+        "Antarctica",
+        "Greenland",
+        "Pacific Ocean islands"
+      ],
+      "answer": "Fertile Crescent (Middle East)",
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "question": "Megafauna extinction prachin manav activities se judi ho sakti hai — yeh debate kaunse topic se sambandhit hai?",
+      "options": [
+        "Human hunting vs climate change",
+        "Space exploration",
+        "Industrial revolution",
+        "Renaissance art"
+      ],
+      "answer": "Human hunting vs climate change",
+      "difficulty": "hard"
+    }
+  ],
+  "generatedAt": "2025-11-23T00:00:00Z",
+  "author": "Generated for user"
+}
